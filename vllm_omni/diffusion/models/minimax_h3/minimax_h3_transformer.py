@@ -1924,3 +1924,7 @@ __all__ = [
     "MiniMaxH3DiTModel",
     "_reorder_grouped_qkv_to_qkv",
 ]
+
+# --- h3_overlap hook ---
+from .h3_overlap import install as _h3_overlap_install
+_h3_overlap_install(MiniMaxH3DiTBlock)
